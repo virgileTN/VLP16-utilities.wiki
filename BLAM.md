@@ -12,11 +12,15 @@ cmake ..
 make install
 ```
 That may take a while...
-
-git clone https://github.com/erik-nelson/blam.git
-
+###Installing required ros-packages : 
+```
 sudo apt-get install libeigen3-dev
 sudo apt-get install ros-indigo-pcl-ros
+```
 
+##Installing Blam
+```
+git clone https://github.com/erik-nelson/blam.git
 cd blam/
 ./update
+```
