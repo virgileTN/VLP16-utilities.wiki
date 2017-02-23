@@ -31,9 +31,9 @@ catkin_make
 ## Running VLP16 lidar reader
 This node reads broadcasted data from the sensor and publish them to **/velodyne_points** 
 ```
-roslaunch velodyne_pointcloud VLP16_points.launch calibration:=/home/virgile/vlp16cf.yaml
+roslaunch velodyne_pointcloud VLP16_points.launch calibration:=/pathTo/vlp16cf.yaml
 ```
 As you can see, it need a **calibration file** provided by constructor in the USB stick as an XML file. You have to convert it into YAML like that : 
 ```
-rosrun velodyne_pointcloud gen_calibration.py 32db.xml
+rosrun velodyne_pointcloud gen_calibration.py 16db.xml
 ``` 
