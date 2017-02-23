@@ -30,6 +30,9 @@ catkin_make
 ```
 ## Running VLP16 lidar reader
 This node reads broadcasted data from the sensor and publish them to **/velodyne_points** 
+###requirements
+Your ip need to be static and set to 192.168.1.X (X cannot be 201 if the VLP is set so). the mask must be set to /24 or 255.255.255.0.
+###Launching the node
 ```
 roslaunch velodyne_pointcloud VLP16_points.launch calibration:=/pathTo/vlp16cf.yaml
 ```
