@@ -1,4 +1,4 @@
-Blam require [gtsam](https://research.cc.gatech.edu/borg/gtsam) and [ROS](http://www.ros.org/) indigo *or newer*. It turns out that Blam is not compiling with **Kinetic**. Don't worry, it's possible to get it work with kinetic through ros-indigo docker container. 
+Blam require [gtsam](https://research.cc.gatech.edu/borg/gtsam) and [ROS](http://www.ros.org/) indigo *or newer*. It turns out that Blam is not compiling with **Kinetic** for me. Don't worry, it's possible to get it work with kinetic through ros-indigo docker container. 
 
 ## Installing Blam (on a commputer with ros indigo installed)
 ###Installing gtsam lib (latest as described in blam instructions)
