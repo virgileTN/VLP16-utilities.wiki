@@ -18,7 +18,8 @@ sudo apt-get install libeigen3-dev
 sudo apt-get install ros-indigo-pcl-ros
 ```
 
-##Installing Blam
+##Installing Blam 
+Where you want (you should avoid catkin workspace, Blam is creating this own catkin_workspaces, not sure how that affect the process) 
 ```
 git clone https://github.com/erik-nelson/blam.git
 cd blam/
