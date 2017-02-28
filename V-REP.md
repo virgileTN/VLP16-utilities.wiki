@@ -10,3 +10,6 @@ Run the starting script from the top directory:
 ```
 ./vrep.sh
 ```
+
+#Adding VLP16
+Just grab it from componants/sensors
