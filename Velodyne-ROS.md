@@ -1,5 +1,6 @@
 Velodyne is a collection of ROS packages supporting Velodyne high definition 3D LIDARs. They produce a ROS Topic '/velodyne_points' of [PointCloud2](http://docs.ros.org/api/sensor_msgs/html/msg/PointCloud2.html) type containning
 Updated wiki can be found here : http://ros.org/wiki/velodyne
+# Installation
 #### Required ros packages :
 * diagnostic-updater
 ```
@@ -28,6 +29,7 @@ Then run
 ```
 catkin_make
 ```
+#How to run it
 ## Running VLP16 lidar reader
 This node reads broadcasted data from the sensor and publish them to **/velodyne_points** 
 ###requirements
