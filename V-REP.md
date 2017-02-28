@@ -12,4 +12,4 @@ Run the starting script from the top directory:
 ```
 
 #Adding VLP16
-Just grab it from componants/sensors
+Just grab it from components/sensors
