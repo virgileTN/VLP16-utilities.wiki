@@ -42,3 +42,21 @@ As you can see, it need a **calibration file** provided by constructor in the US
 ```
 rosrun velodyne_pointcloud gen_calibration.py 16db.xml
 ``` 
+##With Docker
+Run the container : 
+```
+docker run -it \
+        --rm \
+        --net host \
+        --name vlp \
+        --env ROS_HOSTNAME=coucou \
+        --env ROS_MASTER_URI=http://coucou:11311 \
+        virgiletn/ros-kinetic-vlp16 \
+        bash
+```
+then in container run following 
+```
+cd /home/catkin_ws/
+source devel/setup.bash
+roslaunch velodyne_pointcloud VLP16_points.launch calibration:=/home/vlp16_calibration_file.yaml
+```
