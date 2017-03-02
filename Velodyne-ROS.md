@@ -54,7 +54,7 @@ docker run -it \
         virgiletn/ros-kinetic-vlp16 \
         bash
 ```
-then in container run following 
+then in container run following : (everything is already installed but the calibration file is the one for my vlp16)
 ```
 cd /home/catkin_ws/
 source devel/setup.bash
