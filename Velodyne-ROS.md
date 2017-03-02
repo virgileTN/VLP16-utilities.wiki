@@ -43,7 +43,7 @@ As you can see, it need a **calibration file** provided by constructor in the US
 rosrun velodyne_pointcloud gen_calibration.py 16db.xml
 ``` 
 ##With Docker
-Run the container : 
+Run the container : (coucou is my computer name) 
 ```
 docker run -it \
         --rm \
