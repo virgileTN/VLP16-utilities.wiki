@@ -1,4 +1,9 @@
 Docker allows to use several versions of ROS quite easily and more, let's see how.
+#Docker install 
+You will need docker installed, you can find the official instal tuto here : 
+[https://docs.docker.com/engine/installation/linux/ubuntu/](https://docs.docker.com/engine/installation/linux/ubuntu/)
+And also docker-compose, the tutorial is here :
+[https://docs.docker.com/compose/install/](https://docs.docker.com/compose/install/)
 #Docker essentials
 ##docker run
 Let's start with the latest ros-indigo image from dockerHub :
