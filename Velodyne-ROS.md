@@ -1,15 +1,12 @@
 Velodyne is a collection of ROS packages supporting Velodyne high definition 3D LIDARs. They produce a ROS Topic '/velodyne_points' of [PointCloud2](http://docs.ros.org/api/sensor_msgs/html/msg/PointCloud2.html) type containning
 Updated wiki can be found here : http://ros.org/wiki/velodyne
 #Quick way with Docker
-Run the container : (coucou is my computer name) 
+Run the container :
 ```
 docker run -it \
         --rm \
         --net host \
-        --name vlp \
-        --env ROS_HOSTNAME=coucou \
-        --env ROS_MASTER_URI=http://coucou:11311 \
-        virgiletn/ros-kinetic-vlp16 \
+        virgiletn/ros-kinetic-vlp16
 ```
 # Installation
 #### Required ros packages :
