@@ -10,6 +10,7 @@ docker run -it \
         --env ROS_HOSTNAME=coucou \
         --env ROS_MASTER_URI=http://coucou:11311 \
         virgiletn/ros-kinetic-vlp16 \
+```
 # Installation
 #### Required ros packages :
 * diagnostic-updater
