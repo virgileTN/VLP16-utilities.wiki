@@ -52,11 +52,3 @@ docker run -it \
         --env ROS_HOSTNAME=coucou \
         --env ROS_MASTER_URI=http://coucou:11311 \
         virgiletn/ros-kinetic-vlp16 \
-        bash
-```
-then in container run following : (everything is already installed but the calibration file is the one for my vlp16)
-```
-cd /home/catkin_ws/
-source devel/setup.bash
-roslaunch velodyne_pointcloud VLP16_points.launch calibration:=/home/vlp16_calibration_file.yaml
-```
