@@ -1,5 +1,15 @@
 Velodyne is a collection of ROS packages supporting Velodyne high definition 3D LIDARs. They produce a ROS Topic '/velodyne_points' of [PointCloud2](http://docs.ros.org/api/sensor_msgs/html/msg/PointCloud2.html) type containning
 Updated wiki can be found here : http://ros.org/wiki/velodyne
+#Quick way with Docker
+Run the container : (coucou is my computer name) 
+```
+docker run -it \
+        --rm \
+        --net host \
+        --name vlp \
+        --env ROS_HOSTNAME=coucou \
+        --env ROS_MASTER_URI=http://coucou:11311 \
+        virgiletn/ros-kinetic-vlp16 \
 # Installation
 #### Required ros packages :
 * diagnostic-updater
@@ -41,14 +51,4 @@ roslaunch velodyne_pointcloud VLP16_points.launch calibration:=/pathTo/vlp16cf.y
 As you can see, it need a **calibration file** provided by constructor in the USB stick as an XML file. You have to convert it into YAML like that : 
 ```
 rosrun velodyne_pointcloud gen_calibration.py 16db.xml
-``` 
-##With Docker
-Run the container : (coucou is my computer name) 
 ```
-docker run -it \
-        --rm \
-        --net host \
-        --name vlp \
-        --env ROS_HOSTNAME=coucou \
-        --env ROS_MASTER_URI=http://coucou:11311 \
-        virgiletn/ros-kinetic-vlp16 \
