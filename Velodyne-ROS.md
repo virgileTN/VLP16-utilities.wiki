@@ -1,5 +1,7 @@
 Velodyne is a collection of ROS packages supporting Velodyne high definition 3D LIDARs. They produce a ROS Topic '/velodyne_points' of [PointCloud2](http://docs.ros.org/api/sensor_msgs/html/msg/PointCloud2.html) type containning
 Updated wiki can be found here : http://ros.org/wiki/velodyne
+#Network configuration
+Your ip need to be static and set to 192.168.1.X (X cannot be 201 if the VLP is set so). the mask must be set to /24 or 255.255.255.0.
 #Quick way with Docker
 Run the container :
 ```
@@ -40,8 +42,6 @@ catkin_make
 #How to run it
 ## Running VLP16 lidar reader
 This node reads broadcasted data from the sensor and publish them to **/velodyne_points** 
-###requirements
-Your ip need to be static and set to 192.168.1.X (X cannot be 201 if the VLP is set so). the mask must be set to /24 or 255.255.255.0.
 ###Launching the node
 ```
 roslaunch velodyne_pointcloud VLP16_points.launch calibration:=/pathTo/vlp16cf.yaml
