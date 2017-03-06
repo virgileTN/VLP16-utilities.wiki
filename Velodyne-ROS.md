@@ -3,7 +3,7 @@ Updated wiki can be found here : http://ros.org/wiki/velodyne
 #Network configuration
 Your ip need to be static and set to 192.168.1.X (X cannot be 201 if the VLP is set so). the mask must be set to /24 or 255.255.255.0.
 #Quick way with Docker
-You need to have docker installed [https://github.com/virgileTN/VLP16-utilities/wiki/Docker#docker-install](install links)
+You need to have docker installed [docker install](https://github.com/virgileTN/VLP16-utilities/wiki/Docker#docker-install)
 Run the container :
 ```
 docker run -it \
