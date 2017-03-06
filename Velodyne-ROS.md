@@ -12,15 +12,16 @@ docker run -it \
         --net host \
         virgiletn/ros-kinetic-vlp16
 ```
+The container will automatically use default calibration file (for the vlp i'm currently using).  
 # Classic way (Install on computer)
 #### Required ros packages :
 * diagnostic-updater
 ```
-sudo apt-get install ros-indigo-diagnostic-updater
+sudo apt-get install ros-kinetic-diagnostic-updater
 ```
 * angles
 ```
-sudo apt-get install ros-indigo-angles
+sudo apt-get install ros-kinetic-angles
 ```
 #### Required libraries :
 * libyaml-cpp-dev
