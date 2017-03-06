@@ -12,7 +12,7 @@ docker run -it \
         --net host \
         virgiletn/ros-kinetic-vlp16
 ```
-# Installation
+# Full Installation (not required for the docker way)
 #### Required ros packages :
 * diagnostic-updater
 ```
