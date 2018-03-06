@@ -11,7 +11,7 @@ The following table gives several measurements and data obtained respectively by
 |                      	| DOC    	|        	| Network 	|       	| Ros    	|         	|
 |----------------------	|--------	|--------	|---------	|-------	|--------	|---------	|
 |                      	| Single 	| Dual   	| Single  	| Dual  	| Single 	| Dual    	|
-| Bandwidth(MB)        	| 8      	| 16     	| 1.1 (data only)     	| 2.08 (data only) 	| 6      	| 12      	|
+| Bandwidth(MB)        	| ~1      	| ~2     	| 1.1 (data only)     	| 2.08 (data only) 	| 6      	| 12      	|
 | Data packet size     	| 1248B  	| 1248B  	| 1248B   	| 1248B 	| 0.6MB  	| 0.75MB  	|
 | Position packet size 	| 554B   	| 554B   	| 554B    	| 554B  	|      - 	|       - 	|
-| Frequency (Hz)       	|      - 	|      - 	| 900     	| 1700  	| 10     	| 16      	|
+| Frequency (Hz)       	|      754 	|      1508 	| 900     	| 1700  	| 10     	| 16      	|
