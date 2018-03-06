@@ -1,7 +1,7 @@
 # Network Usage :
 There is several ways to use VLP16 data. The Lidar can broadcast two types of packets on is own network :
--Position packets (position provided by gps if granted)
--Data packets (Lidar ranges and intensities)
+- Position packets (position provided by gps if granted)
+- Data packets (Lidar ranges and intensities)
 
 The ROS node who handles networks messages convert them to [PointCloud2](http://docs.ros.org/api/sensor_msgs/html/msg/PointCloud2.html) messages published on '/Velodyne_points' topic.
 
