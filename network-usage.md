@@ -6,6 +6,8 @@ There is several ways to use VLP16 data. The Lidar can broadcast two types of pa
 The ROS node who handles networks messages convert them to [PointCloud2](http://docs.ros.org/api/sensor_msgs/html/msg/PointCloud2.html) messages published on '/Velodyne_points' topic.
 
 The following table gives several measurements and data obtained respectively by Documentation (DOC), capturing packets with Wireshark (Network) and using rostopic bw and hz tools (ROS).
+
+
 |                      	| DOC    	|        	| Network 	|       	| Ros    	|         	|
 |----------------------	|--------	|--------	|---------	|-------	|--------	|---------	|
 |                      	| Single 	| Dual   	| Single  	| Dual  	| Single 	| Dual    	|
